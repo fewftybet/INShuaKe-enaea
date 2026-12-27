@@ -1,0 +1,29 @@
+﻿# ================= 中教网院 / 中国教育干部网络学院 刷课配置 =================
+# 目标班级页面：浏览器里打开班级课程页，把地址栏整条 URL 复制到下面
+COURSE_LINK = https://study.enaea.edu.cn/circleIndexRedirect.do?action=toNewMyClass&type=course&circleId=你的班级ID&syllabusId=你的课程ID&isRequired=true&studentProgress=0
+
+# 账号密码（Cookie 失效时用它自动重登）
+USERNAME = 你的手机号
+PASSWORD = 你的明文密码
+
+# Cookie（脚本自动写入并优先使用，别手动往里粘分号串）
+COOKIE =
+
+# 单次上报的学时分：服务端硬上限 5，传更大也只按 5 分钟记
+STUDY_MINS_PER_LOG = 5
+
+# 两次上报的最小间隔（秒）。实测冷却约 25 秒，低于它返回 request frequently!
+LOG_INTERVAL = 28
+
+# 目标进度（%）
+TARGET_PROGRESS = 100
+
+# 只刷备注/标题里含这些关键字的课程，逗号分隔；留空 = 全部
+# 例：COURSE_FILTER = 01-政治理论学习,02-维护国家安全
+COURSE_FILTER = 
+
+# 本次最多刷几门课，0 = 不限
+MAX_COURSES = 0
+
+# ---------------- 下面是旧版河南干部网络学院脚本用的配置，已不生效 ----------------
+# COURSER_LINK = "https://www.hngbwlxy.gov.cn/#/courseCenter?channelId=865"
